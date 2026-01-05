@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register • Student Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <%- include('partials/navbar', { active: active }) %>
+
+  <div class="page-wrapper">
+    <div class="card">
+      <h1 class="card-title">Create an account ✨</h1>
+      <p class="card-subtitle">Sign up to start managing your course registrations.</p>
+
+      <form>
+        <div class="form-group">
+          <label for="name">Full name</label>
+          <input id="name" type="text" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" type="password" placeholder="••••••••">
+        </div>
+
+        <button type="button" class="btn-primary">Create account</button>
+      </form>
+
+      <div class="form-footer">
+        Already have an account?
+        <a href="/login">Log in</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelector('form button.btn-primary').onclick = function (e) {
+      e.preventDefault();
+      window.location.href = '/'; // go to dashboard (home)
+    };
+  </script>
+
+</body>
+</html>

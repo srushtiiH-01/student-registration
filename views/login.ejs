@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login • Student Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <%- include('partials/navbar', { active: active }) %>
+
+  <div class="page-wrapper">
+    <div class="card">
+      <h1 class="card-title">Welcome back 👋</h1>
+      <p class="card-subtitle">Sign in to access your course dashboard.</p>
+
+      <form>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" type="password" placeholder="••••••••">
+        </div>
+
+        <button type="button" class="btn-primary">Login</button>
+      </form>
+
+      <div class="form-footer">
+        New here?
+        <a href="/register">Create an account</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelector('form button.btn-primary').onclick = function (e) {
+      e.preventDefault();         // stop normal form submit
+      window.location.href = '/'; // go to dashboard (home route)
+    };
+  </script>
+</body>
+</html>

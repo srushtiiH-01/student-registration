@@ -1,0 +1,46 @@
+[
+  {
+    "studentName": "Student",
+    "selectedCourses": [
+      "Cloud Computing",
+      "Data Mining",
+      "NLP",
+      "AI",
+      "Computer Networks"
+    ],
+    "timestamp": "2025-12-02T15:50:30.883Z"
+  },
+  {
+    "studentName": "Student",
+    "selectedCourses": [
+      "Cloud Computing",
+      "Data Mining",
+      "NLP",
+      "AI",
+      "Computer Networks"
+    ],
+    "timestamp": "2025-12-02T15:50:31.215Z"
+  },
+  {
+    "studentName": "Student",
+    "selectedCourses": [
+      "Cloud Computing",
+      "Data Mining",
+      "NLP",
+      "AI",
+      "Computer Networks"
+    ],
+    "timestamp": "2025-12-02T15:59:58.457Z"
+  },
+  {
+    "studentName": "Student",
+    "selectedCourses": [
+      "Cloud Computing",
+      "Data Mining",
+      "NLP",
+      "AI",
+      "Computer Networks"
+    ],
+    "timestamp": "2025-12-03T05:34:08.143Z"
+  }
+]

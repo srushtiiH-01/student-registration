@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard • Student Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <%- include('partials/navbar', { active: active }) %>
+
+  <div class="page-wrapper">
+    <div class="card">
+      <h1 class="card-title">Welcome, <%= name || "Student" %> 👋</h1>
+      <p class="card-subtitle">Select the courses you want to register for this semester.</p>
+
+      <ul class="dashboard-list">
+        <li>
+          <span>Cloud Computing</span>
+          <span class="tag">4 credits</span>
+        </li>
+        <li>
+          <span>Data Mining</span>
+          <span class="tag">3 credits</span>
+        </li>
+        <li>
+          <span>NLP</span>
+          <span class="tag">3 credits</span>
+        </li>
+        <li>
+          <span>AI</span>
+          <span class="tag">4 credits</span>
+        </li>
+        <li>
+          <span>Computer Networks</span>
+          <span class="tag">3 credits</span>
+        </li>
+      </ul>
+
+      <button type="button"
+              class="btn-primary"
+              style="margin-top:1.2rem;"
+              onclick="saveSelection()">
+        Save course selection
+      </button>
+
+      <div class="form-footer">
+        Demo dashboard for Docker deployment & monitoring experiment.
+      </div>
+    </div>
+  </div>
+
+  <h3>Recent course selections</h3>
+
+  <table id="selectionsTable">
+    <thead>
+      <tr>
+        <th>Student</th>
+        <th>Courses</th>
+        <th>Time</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- rows will be added by JS -->
+    </tbody>
+  </table>
+
+  <script src="/main.js"></script>
+</body>
+</html>
